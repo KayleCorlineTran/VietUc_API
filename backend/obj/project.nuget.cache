@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "qBvZ790cV5A=",
+  "success": true,
+  "projectFilePath": "D:\\VietUc\\VietUc_API\\backend\\backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MSI\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.1\\microsoft.aspnetcore.openapi.9.0.1.nupkg.sha512",
+    "C:\\Users\\MSI\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
